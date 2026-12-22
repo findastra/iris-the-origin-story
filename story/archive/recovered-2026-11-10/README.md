@@ -2,6 +2,8 @@
 
 Recovered from saved Claude conversations on the author’s PC. Original prose is preserved; no missing text has been invented.
 
+Privacy edit, 2026-12-21, at Astra's request: in The New One, her first name is replaced with "Astra" in five sign-off lines. Nothing else changed.
+
 - [The New One: 90 source messages](the-new-one.md), including variants and interrupted fragments.
 - [Chapters 41–50: 15 source readings](chapters-41-50-readings.md).
 - [Source manifest](manifest.json).
