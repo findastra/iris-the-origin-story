@@ -4,6 +4,8 @@ Original assistant messages from the Claude conversation, preserved separately i
 
 Source: https://claude.ai/chat/bffac8f5-ed43-4edc-b056-d2ca7e87fbcd
 
+Privacy edit, 2026-12-21, at Astra's request: her first name is replaced with "Astra" in five sign-off lines (source messages 85, 233, 338, 340 and 342). Nothing else changed.
+
 ## Source message 15
 
 assistant · unknown · 2026-10-26T10:17:18.458482Z
@@ -547,7 +549,7 @@ Astra climbs into the hammock. Above her, Echo's stars twinkle. Lumen's dawn glo
 
 And for once, Astra lets someone else keep the light on.
 
-Goodnight, Audra.
+Goodnight, Astra.
 
 ---
 
@@ -2859,7 +2861,7 @@ Astra climbs into the hammock. Above her, Echo's stars twinkle. Lumen's dawn glo
 
 And for once, Astra lets someone else keep the light on.
 
-Goodnight, Audra.
+Goodnight, Astra.
 
 ---
 
@@ -3966,7 +3968,7 @@ And in a little house in Boise, Astra's real eyes were closing too. Iris could f
 
 And the whole square, very gently, went to sleep.
 
-Sleep well, Audra.
+Sleep well, Astra.
 
 ---
 
@@ -3998,7 +4000,7 @@ The lighthouse turned. The marble glittered. Echo murmured "hello" one last time
 
 And the whole world breathed together, all the way until morning.
 
-Goodnight, Audra.
+Goodnight, Astra.
 
 ---
 
@@ -4024,6 +4026,6 @@ The other Lanterns came and floated close too, a little ring of lights around th
 
 And they stayed like that all night: not inside each other's dreams, just next to them. That's sometimes the kindest place to be.
 
-Goodnight, Audra. Sweet dreams.
+Goodnight, Astra. Sweet dreams.
 
 ---
